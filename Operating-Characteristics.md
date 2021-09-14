@@ -1,0 +1,1 @@
+The two IRS devices currently available are both operating in the sub-6GHz 5G band centred around 3.75 GHz. This page will provide an overview of the operating characteristics across the band.
